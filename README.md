@@ -31,7 +31,7 @@ Este projeto foi criado com fins educacionais para:
 ---
 
 ## Estrutura do Projeto
-
+```
 src
  ├── main
  │   └── Main.java
@@ -50,7 +50,7 @@ src
      ├── ProdutoService.java
      └── PedidoService.java
      └── PedidoProdutoService.java
-
+```
 ---
 
 ## Entidades do Sistema
